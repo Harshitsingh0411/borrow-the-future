@@ -1,0 +1,8 @@
+{
+  "name": "Borrow the Future",
+  "description": "A premium peer-to-peer borrowing and rental marketplace to access everyday gear, outdoor equipment, cameras, and tools sustainably.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
